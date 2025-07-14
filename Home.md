@@ -1,1 +1,1 @@
-Earn upto $500 login https://abc.com [Bug bounty POC]
+Earn upto $500 login https://abc.com
